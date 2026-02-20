@@ -1,0 +1,101 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:134701ea-86f9-494a-9748-f5f850b37013",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-02-20T07:54:13.523935Z",
+    "tools": [
+      {
+        "vendor": "M365 Copilot",
+        "name": "ExcelList-to-CycloneDX",
+        "version": "1.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "name": "User Provided Inventory",
+      "version": "1.0"
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "name": "Amazon Linux 2023",
+      "version": "2023.7.20250609",
+      "bom-ref": "urn:uuid:67c37f7d-b343-55e2-b0af-060c2f0c1bbf"
+    },
+    {
+      "type": "application",
+      "name": "Ubuntu",
+      "version": "24.04.2",
+      "bom-ref": "urn:uuid:0bb02bd2-5dc2-5316-869f-32fd29742953"
+    },
+    {
+      "type": "application",
+      "name": "Docker",
+      "version": "25.0.8",
+      "bom-ref": "urn:uuid:a8a3926a-49e7-57af-86da-0c307318ae56"
+    },
+    {
+      "type": "library",
+      "name": "Amazon Aurora MySQL",
+      "version": "8.0.mysql_aurora.3.08.2",
+      "bom-ref": "urn:uuid:d09e0d55-f3b1-5e66-ac76-287a7d748acf"
+    },
+    {
+      "type": "library",
+      "name": "Amazon RDS for Oracle",
+      "version": "19.0.0.0.ru-2023-07.rur-2023-07.r1",
+      "bom-ref": "urn:uuid:7bbc572b-02f1-504e-99cc-5a3a0bf9712c"
+    },
+    {
+      "type": "library",
+      "name": "Amazon Aurora Postgresql",
+      "version": "16.8",
+      "bom-ref": "urn:uuid:1bf0fef9-af03-5140-a0d9-32c59abd6fda"
+    },
+    {
+      "type": "library",
+      "name": "Amazon ElastiCache with Redis OSS compatibility",
+      "version": "7.0.7",
+      "bom-ref": "urn:uuid:00e78a0d-c1fd-59a3-93c5-c421219704a4"
+    },
+    {
+      "type": "library",
+      "name": "Redis",
+      "version": "7.0.15",
+      "bom-ref": "urn:uuid:997f0e71-c692-5577-9936-c9db42a33b5a"
+    },
+    {
+      "type": "library",
+      "name": "Go",
+      "version": "1.24.10",
+      "bom-ref": "urn:uuid:fb8b53ce-1ffd-5555-8f9a-d7069809934d"
+    },
+    {
+      "type": "library",
+      "name": "Typescript",
+      "version": "5.5.4",
+      "bom-ref": "urn:uuid:93fd5d8d-16ba-543b-820b-ca98d42abc55"
+    },
+    {
+      "type": "library",
+      "name": "PHP",
+      "version": "8.3.28",
+      "bom-ref": "urn:uuid:a4ad17df-7ccf-5cc2-b474-9a633ce34692"
+    },
+    {
+      "type": "library",
+      "name": "Python3",
+      "version": "3.12.3",
+      "bom-ref": "urn:uuid:1f0fbf3e-809e-5ab3-b3dd-3446de7a6e87"
+    },
+    {
+      "type": "library",
+      "name": "Python3",
+      "version": "3.12.11",
+      "bom-ref": "urn:uuid:baba90e4-b419-528a-8be5-b54692f1016b"
+    }
+  ]
+}
